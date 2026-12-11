@@ -55,7 +55,7 @@
     "gh-pages": "^6.3.0",
     "luxon": "^3.7.2",
     "node-addon-api": "^8.9.1",
-    "node-gyp": "^13.0.1",
+    "node-gyp": "^13.2.0",
     "prettier": "^3.9.6",
     "prismjs": "^1.30.0",
     "shx": "^0.4.0",
